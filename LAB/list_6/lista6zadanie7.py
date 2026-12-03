@@ -25,7 +25,7 @@ def compress(text):
 
         return result
 
-print(compress("AAABBBBCAAAaaDD"))
+
 
 def decompress(text):
     result = ""
@@ -33,10 +33,40 @@ def decompress(text):
     if not(text.isalnum()): #Jeśli nie posiada w sobie tylko liter lub/oraz cyfr zwróć None
         return None
 
-    
+    i = 0
+    while i < len(text) - 1:
 
-print(decompress("213"))
-print(string.ascii_letters)
+        if text[i].isalpha():
+
+            num = ""
+            j = 1
+            while text[i+j].isdigit() and i+j < len(text) - 1:
+                num += text[i+j]
+                j += 1
+
+                result += text[i] * int(num) if num else ""
+            
+
+        
+    
+        i += 1
+
+    
+           
+
+        
+
+    return result
+
+
+
+
+    
+print(compress("ABBCCCDDDD"))
+
+print("ABBCCCDDDD")
+print(decompress("AB2C3D4"))
+
 
    
 
