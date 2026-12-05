@@ -40,8 +40,6 @@ dziesatki = {
     "dziewięćdziesiąt":90,
 }
 
-
-
 def zamien(input) -> int:
 
     if isinstance(input, str) and input: #zabezpieczenie przed błednym typem danych
@@ -59,7 +57,6 @@ def zamien(input) -> int:
 
     return result
 
-# input = input("Podaj liczbę: ")
 
 class test_zamien(unittest.TestCase):
 
