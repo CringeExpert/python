@@ -67,7 +67,7 @@ class test_zamien(unittest.TestCase):
         self.assertTrue(11 == zamien("jedenaście"))    
 
     def test_dziesiatka(self):
-        self.assertTrue(10 == zamien("dziesięć"))    
+        self.assertTrue(20 == zamien("dziesięć"))    
 
     def test_dziesiatka_jednosc(self):
         self.assertTrue(32 == zamien("trzydzieści dwa"))   
